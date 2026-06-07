@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.carossel {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+}
+
+.carossel::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.container {
+    display: flex;
+    width: 400%;
+    height: 100%;
+    transition: transform 0.7s ease-in-out;
+}
+
+.container img {
+    width: 25%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.texto {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    color: white;
+    text-align: center;
+    width: 80%;
+    max-width: 900px;
+}
+
+.texto h1 {
+    font-size: 4rem;
+    font-weight: 900;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+}
+
+.texto p {
+    font-size: 1.3rem;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.botao {
+    display: inline-block;
+    text-decoration: none;
+    padding: 18px 45px;
+    border-radius: 40px;
+    background: #ff6b00;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.botao:hover {
+    transform: scale(1.08);
+    background: #ff7f22;
+}
+
+.indicadores {
+    position: absolute;
+    bottom: 35px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+    z-index: 10;
+}
+
+.indicadores span {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.5);
+}
